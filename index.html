@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Interativo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Parquímetro</h1>
+
+        <div class="formulario">
+            <label>Insira o valor (R$):</label>
+            <select id="valor">
+                <option value="0">-- Escolha uma opção --</option>
+                <option value="1.00">R$ 1,00</option>
+                <option value="1.75">R$ 1,75</option>
+                <option value="3.00">R$ 3,00</option>
+            </select>
+            <label>Insira o valor da nota (R$):</label>
+            <select id="cedula">
+                <option value="0">-- Escolha uma opção --</option>
+                <option value="2" id="rs2">R$ 2,00</option>
+                <option value="5">R$ 5,00</option>
+                <option value="10">R$ 10,00</option>
+                <option value="20">R$ 20,00</option>
+                <option value="50">R$ 50,00</option>
+                <option value="100">R$ 100,00</option>
+            </select>
+        
+            <button id="calcular" onclick="acionarCodigo()">Calcular</button>
+        </div>
+
+        <div class="resultado">
+            <p id="mensagem"></p>
+            <p id="tempo"></p>
+            <p id="troco"></p>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
